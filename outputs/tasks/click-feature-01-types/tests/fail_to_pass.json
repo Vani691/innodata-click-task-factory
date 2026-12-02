@@ -1,0 +1,7 @@
+[
+  "tests/test_feature_types.py::test_regex_param_type_success",
+  "tests/test_feature_types.py::test_regex_param_type_failure",
+  "tests/test_feature_types.py::test_regex_param_type_case_insensitive",
+  "tests/test_feature_types.py::test_regex_param_type_metavar",
+  "tests/test_feature_types.py::test_regex_param_type_info_dict"
+]

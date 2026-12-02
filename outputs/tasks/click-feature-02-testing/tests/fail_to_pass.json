@@ -1,0 +1,6 @@
+[
+  "tests/test_feature_testing.py::test_assert_output_contains_success",
+  "tests/test_feature_testing.py::test_assert_output_contains_failure",
+  "tests/test_feature_testing.py::test_assert_output_contains_unicode",
+  "tests/test_feature_testing.py::test_assert_output_contains_multiple_calls"
+]

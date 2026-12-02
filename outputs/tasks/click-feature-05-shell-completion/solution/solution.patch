@@ -1,0 +1,21 @@
+diff --git a/src/click/utils.py b/src/click/utils.py
+index 617ff5e..ac827fc 100644
+--- a/src/click/utils.py
++++ b/src/click/utils.py
+@@ -2,6 +2,16 @@ from __future__ import annotations
+ 
+ import collections.abc as cabc
+ import os
++
++def ensure_dir(path: str) -> None:
++    """Create a directory if it does not exist.
++
++    This utility is added to Click's public API.
++    """
++    if not path:
++        raise ValueError("Path must be a non-empty string")
++    import os as _os
++    _os.makedirs(path, exist_ok=True)
+ import re
+ import sys
+ import typing as t

@@ -1,0 +1,57 @@
+diff --git a/src/click/types.py b/src/click/types.py
+index b6e98a9..78d8b7d 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -326,6 +326,52 @@ class StringParamType(ParamType[str]):
+         return "STRING"
+ 
+ 
++class RegexParamType(StringParamType):
++    """Validate a string against a regular expression.
++
++    Parameters
++    ----------
++    pattern: str
++        The regular expression pattern to match.
++    flags: int, optional
++        Flags passed to :class:`re.Pattern`. Default is ``0``.
++
++    The type returns the original string if it matches the pattern,
++    otherwise it fails with a ``BadParameter`` error.
++    """
++
++    name = "regex"
++
++    def __init__(self, pattern: str, flags: int = 0) -> None:
++        import re
++
++        self.pattern = pattern
++        self.flags = flags
++        self._regex = re.compile(pattern, flags)
++
++    def to_info_dict(self) -> ParamTypeInfoDict:
++        info = super().to_info_dict()
++        # ``info`` is a TypedDict; adding extra keys is acceptable for runtime.
++        info.update({"pattern": self.pattern, "flags": self.flags})
++        return info  # type: ignore[return-value]
++
++    def get_metavar(self, param: Parameter, ctx: Context) -> str | None:
++        return self.pattern
++
++    def convert(
++        self, value: t.Any, param: Parameter | None, ctx: Context | None
++    ) -> str:
++        # Convert to string using the parent implementation first.
++        text = super().convert(value, param, ctx)
++        if not self._regex.fullmatch(text):
++            self.fail(
++                f"{text!r} does not match pattern {self.pattern!r}",
++                param,
++                ctx,
++            )
++        return text
++
++
+ if t.TYPE_CHECKING:
+     # on Python 3.10 this will raise a TypeError
+ 

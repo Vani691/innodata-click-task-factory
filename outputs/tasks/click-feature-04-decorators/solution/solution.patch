@@ -1,0 +1,52 @@
+diff --git a/src/click/decorators.py b/src/click/decorators.py
+index 0c7b6c4..053bfdb 100644
+--- a/src/click/decorators.py
++++ b/src/click/decorators.py
+@@ -130,6 +130,47 @@ def pass_meta_key(
+     return decorator
+ 
+ 
++# Registry for reusable option preset decorators.
++_OPTION_PRESETS: dict[str, list[t.Callable[[t.Any], t.Any]]] = {}
++
++def option_preset(name: str, *decorators: t.Callable[[t.Any], t.Any]) -> None:
++    """Register a preset of option decorators under *name*.
++
++    The *decorators* should be callables such as those returned by
++    :func:`click.option`. They will be applied in the order given when
++    :func:`apply_option_preset` is used.
++
++    :param name: Identifier for the preset.
++    :param decorators: Option decorator callables.
++    :raises ValueError: If a preset with the same name already exists.
++    """
++    if name in _OPTION_PRESETS:
++        raise ValueError(f"Option preset {name!r} already registered")
++    _OPTION_PRESETS[name] = list(decorators)
++
++
++def apply_option_preset(name: str) -> t.Callable[[t.Any], t.Any]:
++    """Return a decorator that applies a previously registered option preset.
++
++    The returned decorator will invoke each option decorator stored under
++    *name* on the target function, effectively adding those options to the
++    command.
++
++    :param name: Name of a previously registered preset.
++    :returns: A decorator that can be stacked on a command function.
++    :raises KeyError: If *name* is not a known preset.
++    """
++    if name not in _OPTION_PRESETS:
++        raise KeyError(f"Option preset {name!r} not found")
++
++    def decorator(f: t.Any) -> t.Any:
++        for opt in _OPTION_PRESETS[name]:
++            f = opt(f)
++        return f
++
++    return decorator
++
++
+ CmdType = t.TypeVar("CmdType", bound=Command)
+ 
+ 

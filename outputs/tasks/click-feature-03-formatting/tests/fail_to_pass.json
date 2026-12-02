@@ -1,0 +1,5 @@
+[
+  "tests/test_feature_formatting.py::test_section_with_underline",
+  "tests/test_feature_formatting.py::test_section_invalid_underline_raises",
+  "tests/test_feature_formatting.py::test_section_indent_restored_on_exception"
+]

@@ -1,0 +1,6 @@
+[
+  "tests/test_ensure_dir.py::test_ensure_dir_creates_directory",
+  "tests/test_ensure_dir.py::test_ensure_dir_idempotent_on_existing_directory",
+  "tests/test_ensure_dir.py::test_ensure_dir_raises_on_empty_path",
+  "tests/test_ensure_dir.py::test_ensure_dir_returns_none"
+]

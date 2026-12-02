@@ -1,0 +1,7 @@
+[
+  "tests/test_feature_decorators.py::test_option_preset_applies_options",
+  "tests/test_feature_decorators.py::test_unknown_preset_raises_keyerror",
+  "tests/test_feature_decorators.py::test_duplicate_preset_registration_raises_valueerror",
+  "tests/test_feature_decorators.py::test_empty_preset_is_noop",
+  "tests/test_feature_decorators.py::test_multiple_presets_combined"
+]

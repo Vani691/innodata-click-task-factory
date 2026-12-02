@@ -1,0 +1,24 @@
+diff --git a/src/click/testing.py b/src/click/testing.py
+index 58696e9..8ed4b7d 100644
+--- a/src/click/testing.py
++++ b/src/click/testing.py
+@@ -28,6 +28,19 @@ else:
+     CaptureMode: t.TypeAlias = t.Literal["sys", "fd"]  # pyright: ignore[reportRedeclaration]
+ ExceptionInfo: t.TypeAlias = tuple[type[BaseException], BaseException, TracebackType]
+ 
++# New helper for testing output containment
++def assert_output_contains(result: "Result", *expected: str) -> None:
++    """Assert that *result*'s output contains all *expected* strings.
++
++    Raises:
++        AssertionError: If any of the expected strings are not found in
++            ``result.output``.
++    """
++    output = getattr(result, "output", "")
++    for exp in expected:
++        if exp not in output:
++            raise AssertionError(f"Expected output to contain {exp!r}, but it was not found.")
++
+ 
+ class EchoingStdin:
+     _input: t.BinaryIO
