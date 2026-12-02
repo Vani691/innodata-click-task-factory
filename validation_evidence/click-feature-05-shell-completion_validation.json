@@ -1,0 +1,43 @@
+{
+  "task_id": "click-feature-05-shell-completion",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "passed_validation_matrix": true,
+  "nop": {
+    "agent": "nop",
+    "command": "harbor run -p /home/dellvani/innodata-task-factory/outputs/tasks -t click-feature-05-shell-completion -a nop -k 1 -o /home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-shell-completion_nop --no-delete -y",
+    "returncode": 0,
+    "reward": 0.0,
+    "stdout_tail": "  3/3 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:20 0:00:00\ntasks \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      3 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     3 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 20s\nResults written to \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-shell-completion_nop/2026-12-01__17-10-30/result.json\nInspect results by running `harbor view \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-shell-completion_nop`\nShare results by running `harbor upload \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-shell-completion_nop/2026-12-01__17-10-30`\n\n",
+    "stderr_tail": ""
+  },
+  "oracle": {
+    "agent": "oracle",
+    "command": "harbor run -p /home/dellvani/innodata-task-factory/outputs/tasks -t click-feature-05-shell-completion -a oracle -k 1 -o /home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-shell-completion_oracle --no-delete -y",
+    "returncode": 0,
+    "reward": 1.0,
+    "stdout_tail": "  3/3 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:19 0:00:00\ntasks \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      3 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     3 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 19s\nResults written to \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-shell-completion_oracle/2026-12-01__17-10-57/result.js\non\nInspect results by running `harbor view \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-shell-completion_oracle`\nShare results by running `harbor upload \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-shell-completion_oracle/2026-12-01__17-10-57`\n\n",
+    "stderr_tail": ""
+  },
+  "mutation": {
+    "mutants_tested": 3,
+    "mutants_killed": 3,
+    "kill_rate": 1.0,
+    "details": [
+      {
+        "mutant": "invert_not@line15",
+        "killed": true,
+        "pytest_rc": 1
+      },
+      {
+        "mutant": "break_raise@line16",
+        "killed": true,
+        "pytest_rc": 1
+      },
+      {
+        "mutant": "flip_true@line18",
+        "killed": true,
+        "pytest_rc": 1
+      }
+    ]
+  }
+}

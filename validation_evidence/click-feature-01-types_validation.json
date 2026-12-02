@@ -1,0 +1,33 @@
+{
+  "task_id": "click-feature-01-types",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "passed_validation_matrix": true,
+  "nop": {
+    "agent": "nop",
+    "command": "harbor run -p /home/dellvani/innodata-task-factory/outputs/tasks -t click-feature-01-types -a nop -k 1 -o /home/dellvani/innodata-task-factory/harbor_jobs/click-feature-01-types_nop --no-delete -y",
+    "returncode": 0,
+    "reward": 0.0,
+    "stdout_tail": "  1/1 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:01:05 0:00:00\ntasks \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 1m 5s\nResults written to \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-01-types_nop/2026\n-12-01__16-23-30/result.json\nInspect results by running `harbor view \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-01-types_nop`\nShare results by running `harbor upload \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-01-types_nop/2026\n-12-01__16-23-30`\n\n",
+    "stderr_tail": ""
+  },
+  "oracle": {
+    "agent": "oracle",
+    "command": "harbor run -p /home/dellvani/innodata-task-factory/outputs/tasks -t click-feature-01-types -a oracle -k 1 -o /home/dellvani/innodata-task-factory/harbor_jobs/click-feature-01-types_oracle --no-delete -y",
+    "returncode": 0,
+    "reward": 1.0,
+    "stdout_tail": "  1/1 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:16 0:00:00\ntasks \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      1 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     1 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 16s\nResults written to \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-01-types_oracle/2\n026-12-01__16-24-41/result.json\nInspect results by running `harbor view \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-01-types_oracle`\nShare results by running `harbor upload \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-01-types_oracle/2\n026-12-01__16-24-41`\n\n",
+    "stderr_tail": ""
+  },
+  "mutation": {
+    "mutants_tested": 1,
+    "mutants_killed": 1,
+    "kill_rate": 1.0,
+    "details": [
+      {
+        "mutant": "invert_not@line46",
+        "killed": true,
+        "pytest_rc": 1
+      }
+    ]
+  }
+}
