@@ -1,0 +1,106 @@
+{
+  "openai/gpt-oss-120b": [
+    {
+      "task_id": "click-feature-01-types",
+      "model": "openai/gpt-oss-120b",
+      "status": "graded",
+      "latency_sec": 3.57,
+      "regression_ok": false,
+      "feature_passed": 0,
+      "feature_total": 5,
+      "reward": 0.0
+    },
+    {
+      "task_id": "click-feature-02-testing",
+      "model": "openai/gpt-oss-120b",
+      "status": "graded",
+      "latency_sec": 1.84,
+      "regression_ok": true,
+      "feature_passed": 4,
+      "feature_total": 4,
+      "reward": 1.0
+    },
+    {
+      "task_id": "click-feature-03-formatting",
+      "model": "openai/gpt-oss-120b",
+      "status": "error",
+      "error": "Edit #1 `search` snippet was not found verbatim in src/click/formatting.py. First 120 chars of search: '@contextmanager\\n    def section(self, name):\\n        \"\"\"Write a paragraph break, a heading, and increase indentation for'",
+      "regression_ok": false,
+      "feature_passed": 0,
+      "feature_total": 0,
+      "reward": 0.0
+    },
+    {
+      "task_id": "click-feature-04-decorators",
+      "model": "openai/gpt-oss-120b",
+      "status": "graded",
+      "latency_sec": 25.52,
+      "regression_ok": true,
+      "feature_passed": 5,
+      "feature_total": 5,
+      "reward": 1.0
+    },
+    {
+      "task_id": "click-feature-05-utils",
+      "model": "openai/gpt-oss-120b",
+      "status": "graded",
+      "latency_sec": 19.56,
+      "regression_ok": true,
+      "feature_passed": 4,
+      "feature_total": 4,
+      "reward": 1.0
+    }
+  ],
+  "openai/gpt-oss-20b": [
+    {
+      "task_id": "click-feature-01-types",
+      "model": "openai/gpt-oss-20b",
+      "status": "graded",
+      "latency_sec": 4.63,
+      "regression_ok": false,
+      "feature_passed": 0,
+      "feature_total": 5,
+      "reward": 0.0
+    },
+    {
+      "task_id": "click-feature-02-testing",
+      "model": "openai/gpt-oss-20b",
+      "status": "graded",
+      "latency_sec": 1.03,
+      "regression_ok": true,
+      "feature_passed": 4,
+      "feature_total": 4,
+      "reward": 1.0
+    },
+    {
+      "task_id": "click-feature-03-formatting",
+      "model": "openai/gpt-oss-20b",
+      "status": "error",
+      "error": "Model failed to return valid JSON edits after 3 attempts.",
+      "regression_ok": false,
+      "feature_passed": 0,
+      "feature_total": 0,
+      "reward": 0.0
+    },
+    {
+      "task_id": "click-feature-04-decorators",
+      "model": "openai/gpt-oss-20b",
+      "status": "graded",
+      "latency_sec": 2.26,
+      "regression_ok": true,
+      "feature_passed": 5,
+      "feature_total": 5,
+      "reward": 1.0
+    },
+    {
+      "task_id": "click-feature-05-utils",
+      "model": "openai/gpt-oss-20b",
+      "status": "graded",
+      "latency_sec": 21.38,
+      "regression_ok": true,
+      "feature_passed": 4,
+      "feature_total": 4,
+      "reward": 1.0
+    }
+  ]
+}

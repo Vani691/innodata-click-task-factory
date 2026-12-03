@@ -2,18 +2,18 @@ schema_version = "1.4"
 artifacts = []
 
 [task]
-name = "vani691/click-feature-05-shell-completion"
+name = "vani691/click-feature-05-utils"
 version = "1.0.0"
 description = "Introduce a new public utility function `click.utils.ensure_dir` that creates a directory if it does not exist, raising a ValueError for empty paths. This enhances Click's helper utilities without affecting existing behavior."
 authors = [{ name = "vani691" }]
-keywords = ["click", "python", "feature-development", "shell_completion"]
+keywords = ["click", "python", "feature-development", "utils"]
 
 [metadata]
 repo = "pallets/click"
 repo_url = "https://github.com/pallets/click.git"
 base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
 license = "BSD-3-Clause"
-subsystem = "shell_completion"
+subsystem = "utils"
 generator_model = "openai/gpt-oss-120b"
 
 [verifier]

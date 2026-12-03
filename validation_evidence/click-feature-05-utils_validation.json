@@ -1,0 +1,43 @@
+{
+  "task_id": "click-feature-05-utils",
+  "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "passed_validation_matrix": true,
+  "nop": {
+    "agent": "nop",
+    "command": "harbor run -p /home/dellvani/innodata-task-factory/outputs/tasks -t click-feature-05-utils -a nop -k 1 -o /home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-utils_nop --no-delete -y",
+    "returncode": 0,
+    "reward": 0.0,
+    "stdout_tail": "  5/5 Mean: 0.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:44 0:00:00\ntasks \u2022 nop\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      5 \u2502          0 \u2502 0.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 0.0    \u2502     5 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 44s\nResults written to \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-utils_nop/2026-12-03__04-16-41/result.json\nInspect results by running `harbor view /home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-utils_nop`\nShare results by running `harbor upload \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-utils_nop/2026-12-03__04-16-41`\n\n",
+    "stderr_tail": ""
+  },
+  "oracle": {
+    "agent": "oracle",
+    "command": "harbor run -p /home/dellvani/innodata-task-factory/outputs/tasks -t click-feature-05-utils -a oracle -k 1 -o /home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-utils_oracle --no-delete -y",
+    "returncode": 0,
+    "reward": 1.0,
+    "stdout_tail": "  5/5 Mean: 1.000 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 0:00:39 0:00:00\ntasks \u2022 oracle\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Trials \u2503 Exceptions \u2503  Mean \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502      5 \u2502          0 \u2502 1.000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Reward \u2503 Count \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 1.0    \u2502     5 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJob Info\nTotal runtime: 39s\nResults written to \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-utils_oracle/2026-12-03__04-17-34/result.json\nInspect results by running `harbor view /home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-utils_oracle`\nShare results by running `harbor upload \n/home/dellvani/innodata-task-factory/harbor_jobs/click-feature-05-utils_oracle/2026-12-03__04-17-34`\n\n",
+    "stderr_tail": "04:18:20 - LiteLLM:WARNING: get_model_cost_map.py:449 - LiteLLM: Failed to fetch remote model cost map from https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json: error fetching https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json: upstream request timed out: deadline has elapsed. Falling back to local backup.\n"
+  },
+  "mutation": {
+    "mutants_tested": 3,
+    "mutants_killed": 3,
+    "kill_rate": 1.0,
+    "details": [
+      {
+        "mutant": "invert_not@line15",
+        "killed": true,
+        "pytest_rc": 1
+      },
+      {
+        "mutant": "break_raise@line16",
+        "killed": true,
+        "pytest_rc": 1
+      },
+      {
+        "mutant": "flip_true@line18",
+        "killed": true,
+        "pytest_rc": 1
+      }
+    ]
+  }
+}

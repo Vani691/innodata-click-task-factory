@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EvalFoundry — Harbor v0.25.0 Evaluation Dashboard</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; padding: 48px 7vw 72px; color: #111827; background: #FFFFFF; line-height: 1.55; }
+  header { border-bottom: 2px solid #111827; padding-bottom: 22px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; }
+  h1 { margin: 0; font-size: 36px; letter-spacing: -0.02em; }
+  .tag { font-family: ui-monospace, monospace; font-size: 13px; color: #1E40AF; font-weight: 600; }
+  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+  .kpi { border-top: 2px solid #CBD5E1; padding-top: 12px; }
+  .kpi-num { font-size: 34px; font-weight: 700; color: #1E40AF; line-height: 1.1; }
+  .kpi-num.green { color: #065F46; }
+  .kpi-lbl { font-size: 13px; color: #4B5563; margin-top: 4px; }
+  .sec { margin-top: 48px; }
+  h2 { font-size: 22px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .sub { color: #4B5563; margin: 0 0 18px; font-size: 14.5px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { font-family: ui-monospace, monospace; font-size: 12px; text-align: left; color: #4B5563; border-bottom: 2px solid #111827; padding: 8px 10px 8px 0; }
+  td { border-bottom: 1px solid #E2E8F0; padding: 11px 10px 11px 0; vertical-align: top; }
+  td.num, th.num { font-family: ui-monospace, monospace; text-align: right; white-space: nowrap; padding-left: 10px; }
+  code { font-family: ui-monospace, monospace; font-size: 12.5px; background: #F1F5F9; padding: 1px 5px; }
+  .pass { font-family: ui-monospace, monospace; font-weight: 700; color: #065F46; }
+  .fail { font-family: ui-monospace, monospace; font-weight: 700; color: #B91C1C; }
+  .chart-wrap { border-top: 1px solid #CBD5E1; border-bottom: 1px solid #CBD5E1; padding: 14px 0; }
+  footer { margin-top: 48px; font-size: 13px; color: #4B5563; border-top: 1px solid #E2E8F0; padding-top: 14px; }
+</style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="tag">TEAM EVALFOUNDRY · INNODATA AI HACKATHON · TRACK 1</div>
+      <h1>Harbor v0.25.0 Coding Task Factory Dashboard</h1>
+    </div>
+    <div class="tag">pallets/click 8.5.1 · commit cf19179e8e</div>
+  </header>
+
+  <section class="kpis">
+    <div class="kpi"><div class="kpi-num green">5/5</div><div class="kpi-lbl">Harbor Matrix PASS (NOP 0.0 / Oracle 1.0)</div></div>
+    <div class="kpi"><div class="kpi-num">21 / 1041</div><div class="kpi-lbl">Feature (fail_to_pass) / Regression Tests</div></div>
+    <div class="kpi"><div class="kpi-num green">90.9%</div><div class="kpi-lbl">Mutation Kill Rate (10/11 mutants)</div></div>
+    <div class="kpi"><div class="kpi-num">₹0</div><div class="kpi-lbl">Total Pipeline &amp; Evaluation Cost</div></div>
+  </section>
+
+  <section class="sec">
+    <h2>Harbor Validation &amp; Mutation Matrix</h2>
+    <p class="sub">Every task package runs in an isolated Docker container (<code>schema_version = "1.4"</code>, <code>environment_mode = "shared"</code>).</p>
+    <table>
+      <thead>
+        <tr><th>Task ID</th><th>Subsystem</th><th>Feature Specification</th><th class="num">F2P</th><th class="num">P2P</th><th class="num">NOP</th><th class="num">Oracle</th><th class="num">Mutants</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>click-feature-01-types</code></td><td><code>types</code></td><td>Introduce a new parameter type that validates strings against a regular expression.</td><td class='num'>5</td><td class='num'>116</td><td class='num'>0.0</td><td class='num'>1.0</td><td class='num'>1/1</td><td><span class='pass'>PASS</span></td></tr><tr><td><code>click-feature-02-testing</code></td><td><code>testing</code></td><td>Introduce a public helper function `assert_output_contains` in `click.testing` that checks whether a Click `Result` object&#x27;s output contains specified substrings, raising an informative AssertionError if not. This aids test writers in asserting CLI output without manually handling string checks.</td><td class='num'>4</td><td class='num'>45</td><td class='num'>0.0</td><td class='num'>1.0</td><td class='num'>2/2</td><td><span class='pass'>PASS</span></td></tr><tr><td><code>click-feature-03-formatting</code></td><td><code>formatting</code></td><td>Add optional underline for section headings in HelpFormatter.</td><td class='num'>3</td><td class='num'>37</td><td class='num'>0.0</td><td class='num'>1.0</td><td class='num'>2/2</td><td><span class='pass'>PASS</span></td></tr><tr><td><code>click-feature-04-decorators</code></td><td><code>decorators</code></td><td>Add a registry for option presets and a decorator to apply them to commands.</td><td class='num'>5</td><td class='num'>785</td><td class='num'>0.0</td><td class='num'>1.0</td><td class='num'>2/3</td><td><span class='pass'>PASS</span></td></tr><tr><td><code>click-feature-05-utils</code></td><td><code>utils</code></td><td>Introduce a new public utility function `click.utils.ensure_dir` that creates a directory if it does not exist, raising a ValueError for empty paths. This enhances Click&#x27;s helper utilities without affecting existing behavior.</td><td class='num'>4</td><td class='num'>58</td><td class='num'>0.0</td><td class='num'>1.0</td><td class='num'>3/3</td><td><span class='pass'>PASS</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+        <section class="sec">
+          <h2>Zero-Leakage Live LLM Benchmark Separation</h2>
+          <p class="sub">Models receive only <code>instruction.md</code> and baseline source—never reference patches or tests. <span style='color:#1D4ED8;font-weight:600'>■ openai/gpt-oss-120b</span> · <span style='color:#047857;font-weight:600'>■ openai/gpt-oss-20b</span></p>
+          <div class="chart-wrap"><svg viewBox="0 0 700 360" width="100%" role="img" aria-label="Reward comparison across tasks">
+<line x1="220.0" y1="24" x2="220.0" y2="326" stroke="#CBD5E1" stroke-width="1"/>
+<text x="220.0" y="346" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#4B5563">0.0</text>
+<line x1="430.0" y1="24" x2="430.0" y2="326" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="430.0" y="346" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#4B5563">0.5</text>
+<line x1="640.0" y1="24" x2="640.0" y2="326" stroke="#CBD5E1" stroke-width="1"/>
+<text x="640.0" y="346" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#4B5563">1.0</text>
+<text x="208" y="60" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="500" fill="#111827">01-types</text>
+<rect x="220" y="42" width="420" height="10" fill="#E2E8F0"/>
+<text x="648" y="51" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#4B5563">Oracle 1.0</text>
+<rect x="220" y="56" width="3.0" height="11" fill="#1D4ED8"/>
+<text x="231.0" y="66" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#1D4ED8">0.00</text>
+<rect x="220" y="70" width="3.0" height="11" fill="#047857"/>
+<text x="231.0" y="80" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#047857">0.00</text>
+<text x="208" y="116" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="500" fill="#111827">02-testing</text>
+<rect x="220" y="98" width="420" height="10" fill="#E2E8F0"/>
+<text x="648" y="107" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#4B5563">Oracle 1.0</text>
+<rect x="220" y="112" width="420.0" height="11" fill="#1D4ED8"/>
+<text x="648.0" y="122" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#1D4ED8">1.00</text>
+<rect x="220" y="126" width="420.0" height="11" fill="#047857"/>
+<text x="648.0" y="136" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#047857">1.00</text>
+<text x="208" y="172" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="500" fill="#111827">03-formatting</text>
+<rect x="220" y="154" width="420" height="10" fill="#E2E8F0"/>
+<text x="648" y="163" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#4B5563">Oracle 1.0</text>
+<rect x="220" y="168" width="3.0" height="11" fill="#1D4ED8"/>
+<text x="231.0" y="178" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#1D4ED8">0.00</text>
+<rect x="220" y="182" width="3.0" height="11" fill="#047857"/>
+<text x="231.0" y="192" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#047857">0.00</text>
+<text x="208" y="228" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="500" fill="#111827">04-decorators</text>
+<rect x="220" y="210" width="420" height="10" fill="#E2E8F0"/>
+<text x="648" y="219" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#4B5563">Oracle 1.0</text>
+<rect x="220" y="224" width="420.0" height="11" fill="#1D4ED8"/>
+<text x="648.0" y="234" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#1D4ED8">1.00</text>
+<rect x="220" y="238" width="420.0" height="11" fill="#047857"/>
+<text x="648.0" y="248" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#047857">1.00</text>
+<text x="208" y="284" text-anchor="end" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="500" fill="#111827">05-utils</text>
+<rect x="220" y="266" width="420" height="10" fill="#E2E8F0"/>
+<text x="648" y="275" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#4B5563">Oracle 1.0</text>
+<rect x="220" y="280" width="420.0" height="11" fill="#1D4ED8"/>
+<text x="648.0" y="290" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#1D4ED8">1.00</text>
+<rect x="220" y="294" width="420.0" height="11" fill="#047857"/>
+<text x="648.0" y="304" font-family="IBM Plex Mono, monospace" font-size="11.5" fill="#047857">1.00</text>
+</svg></div>
+        </section>
+        
+
+  <footer>Generated automatically by <code>generate_dashboard.py</code> · Repo: <code>github.com/Vani691/innodata-click-task-factory</code></footer>
+</body>
+</html>

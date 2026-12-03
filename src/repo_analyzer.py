@@ -78,6 +78,15 @@ CLICK_SUBSYSTEMS: List[Dict[str, object]] = [
         ),
     },
     {
+        "key": "utils",
+        "source_file": "src/click/utils.py",
+        "regression_test_files": ["tests/test_utils.py"],
+        "focus_prompt": (
+            "Design a realistic new filesystem or text-stream helper utility in click/utils.py "
+            "with strict input validation and backwards compatibility."
+        ),
+    },
+    {
         "key": "shell_completion",
         "source_file": "src/click/shell_completion.py",
         "regression_test_files": ["tests/test_shell_completion.py"],
